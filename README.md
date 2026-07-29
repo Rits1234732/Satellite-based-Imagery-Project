@@ -1,5 +1,5 @@
 
-🏠 Multimodal House Price Prediction
+ Multimodal House Price Prediction
 
 Tabular + Satellite Image Based Valuation
 
